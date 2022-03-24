@@ -6,7 +6,7 @@
 3. Rodzaj aplikacji: mobilna - Android
 4. Technologia:
    Flutter, Dart, Android Studio/Visual Studio Code
-   Baza danych: Firebase
+   ; Baza danych: Firebase
 
 ***
 
