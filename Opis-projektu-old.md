@@ -3,7 +3,7 @@
 3. Rodzaj aplikacji: mobilna - android
 4. Technologia: Flutter, Dart, Android Studio/Visual Studio Baza danych: sqflite, drift, firebase??
 
-5.Funkcjonalności:
+5. Funkcjonalności:
 Na początku należy ustalić swój cel: ile czasu tygodniowo chcemy poświęcić na trening, jaką dietę preferujemy, jej kaloryczność itd.
 
 Cztery główne zakładki
